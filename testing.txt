@@ -1,0 +1,31 @@
+# 1. AWS Access Key
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+
+# 2. AWS Secret Key
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+# 3. GitHub Personal Access Token (classic)
+GITHUB_TOKEN=ghp_1234567890abcdefghijklmnopqrstuvwxyz
+
+# 4. GitHub Fine-grained token
+GITHUB_FINE_GRAINED_TOKEN=github_pat_11AA22BB33CC44DD55EE_abcdefghijklmnopqrstuvwxyz1234
+
+# 5. Slack Bot Token
+SLACK_BOT_TOKEN=xoxb-123456789012-123456789012-abcdefghijklmnopqrstuvwx
+
+# 6. Slack Webhook URL
+SLACK_WEBHOOK=https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX
+
+# 7. Google API Key
+GOOGLE_API_KEY=AIzaSyDUMMYKEYEXAMPLE1234567890
+
+# 8. JWT Secret
+JWT_SECRET=super-secret-jwt-signing-key-123456
+
+# 9. Private RSA Key (shortened – enough to trigger)
+-----BEGIN RSA PRIVATE KEY-----
+MIICXAIBAAKBgQDdummyexamplekeydummyexamplekey
+-----END RSA PRIVATE KEY-----
+
+# 10. Database Password
+DATABASE_PASSWORD=P@ssw0rd!VerySecret123
